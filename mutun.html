@@ -4,8 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المتون العلمية | EduCtrifi</title>
-  <meta name="description" content="استمع وحمل متون علمية: ألفية ابن مالك، المرشد المعين، البيقونية، الرحبية بصيغة MP3 و PDF.">
+  <meta name="description" content="متون علمية مسموعة ومقروءة في التوحيد والنحو وأصول الفقه بصوت بلقاسم طريفي.">
   <link rel="canonical" href="https://trifibelkacem.github.io/edu-ctrifi/mutun.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Cairo:wght@600;700&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
@@ -24,56 +26,75 @@
       <button id="themeBtn">🌙 الوضع الليلي</button>
     </div>
   </nav>
-  <div class="nav-overlay" id="navOverlay"></div> <!-- 1. اضفته لانه ناقص -->
-
+  <div class="nav-overlay" id="navOverlay"></div>
+  
   <main class="container">
     <header class="page-hero">
-      <img src="yez.jpg" alt="خلفية المتون العلمية" class="page-hero-img"> <!-- صلحت ال alt -->
-      <h1>📖 المتون العلمية</h1>
-      <p>استمع للمتن أو حمله بصيغة PDF.</p>
+      <img src="yez.jpg" alt="خلفية المتون" class="page-hero-img">
+      <h1>المتون العلمية</h1>
+      <p>مقروءة ومسموعة للتحفيظ والمراجعة</p>
     </header>
-    
-    <div class="card-grid"> <!-- 2. استخدمت نفس الكلاسات عشان التنسيق يكون موحد -->
 
-      <div class="card mutn-card"> <!-- ضفت card عشان ياخذ ستايل style.css -->
-        <div class="card-icon">1️⃣</div>
-        <h3>ألفية ابن مالك</h3>
-        <p><strong>الشرح:</strong> منظومة في النحو والصرف، 1002 بيت.</p>
+    <div class="card-grid" id="mutun">
+      
+      <!-- 1. التوحيد -->
+      <div class="card mutn-card">
+        <h3>الأصول الثلاثة</h3>
+        <p>للشيخ محمد بن عبدالوهاب رحمه الله</p>
         <div class="btn-group">
-          <audio controls src="audio/alfiya.mp3"></audio>
-          <a class="btn" href="files/alfiya.pdf" download>📄 تحميل PDF</a> <!-- استخدمت class="btn" -->
+          <audio controls src="audio/osool.mp3"></audio>
+          <a href="files/osool.pdf" class="btn" download>📥 تحميل PDF</a>
         </div>
       </div>
 
       <div class="card mutn-card">
-        <div class="card-icon">2️⃣</div>
-        <h3>المرشد المعين - ابن عاشر</h3>
-        <p><strong>الشرح:</strong> متن فقه مالكي في العقيدة والعبادات.</p>
+        <h3>القواعد الأربع</h3>
+        <p>للشيخ محمد بن عبدالوهاب رحمه الله</p>
         <div class="btn-group">
-          <audio controls src="audio/ibn_ashir.mp3"></audio>
-          <a class="btn" href="files/ibn_ashir.pdf" download>📄 تحميل PDF</a>
+          <audio controls src="audio/qawaid.mp3"></audio>
+          <a href="files/qawaid.pdf" class="btn" download>📥 تحميل PDF</a>
         </div>
       </div>
 
       <div class="card mutn-card">
-        <div class="card-icon">3️⃣</div>
-        <h3>البيقونية - مصطلح الحديث</h3>
-        <p><strong>الشرح:</strong> 34 بيت في علم الحديث.</p>
+        <h3>نواقض الإسلام</h3>
+        <p>للشيخ محمد بن عبدالوهاب رحمه الله</p>
         <div class="btn-group">
-          <audio controls src="audio/bayquniyya.mp3"></audio>
-          <a class="btn" href="files/bayquniyya.pdf" download>📄 تحميل PDF</a>
+          <audio controls src="audio/nawaqid.mp3"></audio>
+          <a href="files/nawaqid.pdf" class="btn" download>📥 تحميل PDF</a>
         </div>
       </div>
 
+      <!-- 2. النحو -->
       <div class="card mutn-card">
-        <div class="card-icon">4️⃣</div>
-        <h3>الرحبية - الميراث</h3>
-        <p><strong>الشرح:</strong> متن مختصر في علم الفرائض.</p>
+        <h3>الآجرومية</h3>
+        <p>لابن آجروم في أصول النحو</p>
         <div class="btn-group">
-          <audio controls src="audio/rahbiya.mp3"></audio>
-          <a class="btn" href="files/rahbiya.pdf" download>📄 تحميل PDF</a>
+          <audio controls src="audio/ajromia.mp3"></audio>
+          <a href="files/ajromia.pdf" class="btn" download>📥 تحميل PDF</a>
         </div>
       </div>
+
+      <!-- 3. أصول الفقه -->
+      <div class="card mutn-card">
+        <h3>الورقات</h3>
+        <p>لإمام الحرمين الجويني في أصول الفقه</p>
+        <div class="btn-group">
+          <audio controls src="audio/waraqat.mp3"></audio>
+          <a href="files/waraqat.pdf" class="btn" download>📥 تحميل PDF</a>
+        </div>
+      </div>
+
+      <!-- 4. العقيدة -->
+      <div class="card mutn-card">
+        <h3>نونية القحطاني</h3>
+        <p>مختارات من القصيدة النونية في السنة</p>
+        <div class="btn-group">
+          <audio controls src="audio/nunia.mp3"></audio>
+          <a href="files/nunia.pdf" class="btn" download>📥 تحميل PDF</a>
+        </div>
+      </div>
+
     </div>
   </main>
 
@@ -81,16 +102,16 @@
     <div class="footer-content">
       <div class="footer-col">
         <h3>التنقل السريع</h3>
-        <a href="index.html">الصفحة الرئيسية</a>
+        <a href="index.html">الرئيسية</a>
         <a href="about.html">من نحن</a>
-        <a href="contact.html">اتصل بنا</a>
         <a href="privacy.html">سياسة الخصوصية</a>
         <a href="terms.html">اتفاقية الاستخدام</a>
+        <a href="contact.html">اتصل بنا</a>
       </div>
       <div class="footer-col">
         <h3>هواياتي</h3>
         <a href="hobbies.html#reading">📚 القراءة</a>
-        <a href="mutun.html" class="active">💻 المتون</a> <!-- فعلت الرابط -->
+        <a href="mutun.html" class="active">💻 المتون</a>
         <a href="hobbies.html#islam">🕌 العلوم الإسلامية</a>
         <a href="hobbies.html#travel">🌍 السفر</a>
       </div>
@@ -103,30 +124,20 @@
       </div>
       <div class="footer-col">
         <h3>مواقع خارجية </h3>
-        <a href="https://quran.com/ar" target="_blank" rel="noopener">📝 القرآن الكريم </a> <!-- صلحت الاملاء -->
+        <a href="https://quran.com/ar" target="_blank" rel="noopener">📝 القرآن الكريم </a>
         <a href="https://sunnah.global/" target="_blank" rel="noopener">💻 السنة النبوية </a>
         <a href="https://www.khutabaa.net/ar/forums/134701" target="_blank" rel="noopener">🕌 ملتقى الخطباء </a>
         <a href="https://a-alqasim.com/" target="_blank" rel="noopener">📖 اللغة العربية </a>
       </div>
     </div>
-    
     <div class="footer-bottom">
-      <span class="edu">موقع تعليمي</span> <!-- وحدت الصياغة -->
+      <span class="edu">موقع تعليمي</span>
       <span class="trifi">Copyright © 2026 <span>Trifi</span></span>
-      <span class="edu">جميع الحقوق محفوظة</span> <!-- شلت span.copy الزايد -->
-    </div>
-    <div class="social-icons">
-      <a href="https://www.facebook.com/tryfyblqsm/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-      <a href="https://www.instagram.com/tryfyblqsm/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="https://www.youtube.com/@Trifibelkacem" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-      <a href="https://t.me/yezremtoor" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
-      <a href="https://wa.me/213663449629" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-      <a href="https://x.com/dahra_com" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-twitter"></i></a>
-      <a href="https://github.com/trifibelkacem" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <span class="edu">جميع الحقوق محفوظة</span>
     </div>
   </footer>
-
+  
   <button id="backToTop" title="الرجوع للأعلى">↑</button>
-  <script src="script.js"></script> <!-- حذفت كود الجواب لانه مو موجود -->
+  <script src="script.js"></script>
 </body>
 </html>
